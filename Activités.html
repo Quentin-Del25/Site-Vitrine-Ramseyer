@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nos Activités — Le Savon Bisontin</title>
+    <link rel="stylesheet" href="./AccueilStyle.css">
+    <link rel="stylesheet" href="./ActivitésStyle.css">
+    <meta name="description" content="Découvrez toutes nos activités et ateliers — Le Savon Bisontin">
+</head>
+<body>
+    <!-- En-tête et navigation -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="accueil.html" class="brand">
+                <img src="./Photos/Le Savon Bisontin Logo.jpg" alt="Logo Le Savon Bisontin" class="logo">
+                <span class="brand-text">
+                    <span class="company-name">Le Savon Bisontin</span>
+                    <span class="slogan">Savons artisanaux — Douceur & Tradition</span>
+                </span>
+            </a>
+            <nav>
+                <ul class="main-nav">
+                    <li><a href="accueil.html">Accueil</a></li>
+                    <li><a href="activités.html" class="active">Activités</a></li>
+                    <li><a href="Historique.html">Historique</a></li>
+                    <li><a href="Équipe.html">Notre Équipe</a></li>
+                    <li><a href="Catalogue.html">Catalogue</a></li>
+                    <li><a href="Contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Bannière Héro -->
+    <section class="hero" role="region" aria-label="Bannière Réalisations">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Nos Réalisations</h1>
+            <p class="hero-sub">Des projets qui reflètent notre passion et notre excellence artisanale</p>
+        </div>
+    </section>
+
+    <!-- Contenu principal -->
+    <main class="container">
+        <!-- Section Introduction -->
+        <section class="intro-section">
+            <h2>Notre histoire en projets</h2>
+            <p>Depuis notre création, nous avons réalisé de nombreux projets qui témoignent de notre engagement envers la qualité, l'innovation et la durabilité. Décourez les jalons importants de notre parcours.</p>
+        </section>
+
+        <!-- Filtres interactifs -->
+        <section class="filter-section">
+            <h2 class="section-title">Filtrer par catégorie</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">Tous les projets</button>
+                <button class="filter-btn" data-filter="savons">Gammes de savons</button>
+                <butte réalisations -->
+        <section class="activities-grid">
+            <!-- Réalisation 1 : Gamme Savons Classiques -->
+            <article class="activity-card" data-category="savons">
+                <div class="activity-header">
+                    <div class="activity-badge">Gamme de savons</div>
+                    <div class="activity-image" style="background: linear-gradient(135deg, #2a7a5f 0%, #3d9a7f 100%);">
+                        🧼
+                    </div>
+                </div>
+                <div class="activity-content">
+                    <h3>Gamme Savons Classiques</h3>
+                    <p class="activity-description">Notre collection incontournable : savons artisanaux traditionnels fabriqués selon la méthode ancestrale de saponification à froid.</p>
+                    <div class="activity-meta">
+                        <span class="meta-item">📅 Lancement 2018</span>
+                        <span class="meta-item">🎯 Bestseller</span>
+                        <span class="meta-item">⭐ 5/5 étoiles</span>
+                    </div>
+                    <ul class="activity-highlights">
+                        <li>10 parfums disponibles</li>
+                        <li>100% ingrédients naturels</li>
+                        <li>Biodégradables</li>
+                    </ul>
+                    <button class="btn btn-primary btn-small" onclick="openDetails('projet1')">Découvrir</button>
+                </div>
+            </article>
+
+            <!-- Réalisation 2 : Gamme Bio Premium -->
+            <article class="activity-card" data-category="savons">
+                <div class="activity-header">
+                    <div class="activity-badge">Gamme de savons</div>
+                    <div class="activity-image" style="background: linear-gradient(135deg, #ffd27a 0%, #ffdb99 100%);">
+                        👑
+                    </div>
+                </div>
+                <div class="activity-content">
+                    <h3>Gamme Bio Premium</h3>
+                    <p class="activity-description">Notre collection haut de gamme : savons bio certifiés avec ingrédients premium et emballage écologique luxueux.</p>
+                    <div class="activity-meta">
+                        <span class="meta-item">📅 Lancement 2020</span>
+                        <span class="meta-item">🌱 Bio certifiée</span>
+                        <span class="meta-item">♻️ Éco-emballage</span>
+                    </div>
+                    <ul class="activity-highlights">
+                        <li>5 savons signatures</li>
+                        <li>Certification Ecocert</li>
+                        <li>Packaging recyclable 100%</li>
+                    </ul>
+                    <button class="btn btn-primary btn-small" onclick="openDetails('projet2')">Découvrir</button>
+                </div>
+            </article>
+
+            <!-- Réalisation 3 : Innovation Savons Spécialisés -->
+            <article class="activity-card" data-category="innovations">
+                <div class="activity-header">
+                    <div class="activity-badge">Innovation</div>
+                    <div class="activity-image" style="background: linear-gradient(135deg, #1a3a32 0%, #2a5a52 100%);">
+                        🔬
+                    </div>
+                </div>
+                <div class="activity-content">
+                    <h3>Savons Spécialisés Thérapeutiques</h3>
+                    <p class="activity-description">R&D innovante : savons développés pour les peaux sensibles, atopiques et problématiques avec formules dermatologiquement testées.</p>
+                    <div class="activity-meta">
+                        <span class="meta-item">📅 Lancement 2021</span>
+                        <span class="meta-item">🧪 Testé dermato</span>
+                        <span class="meta-item">✅ Hypoallergénique</span>
+                    </div>
+                    <ul class="activity-highlights">
+                        <li>3 formulations spéciales</li>
+                        <li>Approuvés dermatologues</li>
+                        <li>Pour peaux sensibles</li>
+                    </ul>
+                    <button class="btn btn-primary btn-small" onclick="openDetails('projet3')">Découvrir</button>
+                </div>
+            </article>
+
+            <!-- Réalisation 4 : Collaboration Beauté Naturelle -->
+            <article class="activity-card" data-category="collaborations">
+                <div class="activity-header">
+                    <div class="activity-badge">Collaboration</div>
+                    <div class="activity-image" style="background: linear-gradient(135deg, #6b7773 0%, #8b9799 100%);">
+                        🤝
+                    </div>
+                </div>
+                <div class="activity-content">
+                    <h3>Partenariat avec Cosmétiques Naturels</h3>
+                    <p class="activity-description">Collaboration avec une marque suisse premium : création d'une ligne cobranded exclusive 100% naturelle et certifiée.</p>
+                    <div class="activity-meta">
+                        <span class="meta-item">📅 2022-2023</span>
+                        <span class="meta-item">🌍 International</span>
+                        <span class="meta-item">🏆 Récompensé</span>
+                    </div>
+                    <ul class="activity-highlights">
+                        <li>Ligne cobranded exclusive</li>
+                        <li>Distribution en Suisse & France</li>
+                        <li>+15,000 unités vendues</li>
+                    </ul>
+                    <button class="btn btn-primary btn-small" onclick="openDetails('projet4')">Découvrir</button>
+                </div>
+            </article>
+
+            <!-- Réalisation 5 : Durabilité Packaging Recyclé -->
+            <article class="activity-card" data-category="durabilite">
+                <div class="activity-header">
+                    <div class="activity-badge">Durabilité</div>
+                    <div class="activity-image" style="background: linear-gradient(135deg, #4ca8a8 0%, #6bc8c8 100%);">
+                        ♻️
+                    </div>
+                </div>
+                <div class="activity-content">
+                    <h3>Projet Zéro Déchet 2023</h3>
+                    <p class="activity-description">Initiative majeure : transition vers 100% emballages recyclables et réduction de 40% de l'empreinte carbone de production.</p>
+                    <div class="activity-meta">
+                        <span class="meta-item">📅 2023</span>
+                        <span class="meta-item">🌿 -40% CO2</span>
+                        <span class="meta-item">✅ Atteint</span>
+                    </div>
+                    <ul class="activity-highlights">
+                        <li>100% emballage recyclé</li>
+                        <li>Réduction 40% carbone</li>
+                        <li>Certifié neutre carbone</li>
+                    </ul>
+                    <button class="btn btn-primary btn-small" onclick="openDetails('projet5')">Découvrir</button>
+                </div>
+            </article>
+
+            <!-- Réalisation 6 : Reconnaissance Nationale -->
+            <article class="activity-card" data-category="reconnaissance">
+                <div class="activity-header">
+                    <div class="activity-badge">Reconnaissance</div>
+                    <div class="activity-image" style="background: linear-gradient(135deg, #d4a574 0%, #e8c4a0 100%);">
+                        🏆
+                    </div>
+                </div>
+                <div class="activity-content">
+                    <h3>Meilleur Savonnier 2023</h3>
+                    <p class="activity-description">Prix national d'excellence : Le Savon Bisontin distingué comme meilleur savonnier artisanal de France par le jury expert du salon des Métiers.</p>
+                    <div class="activity-meta">
+                        <span class="meta-item">📅 Décembre 2023</span>
+                        <span class="meta-item">🇫🇷 National</span>
+                        <span class="meta-item">⭐ Premium</span>
+                    </div>
+                    <ul class="activity-highlights">
+                        <li>Prix national décerné</li>
+                        <li>Jury experts indépendants</li>
+                        <li>Médaille d'or artisanat</li>
+                    </ul>
+                    <button class="btn btn-primary btn-small" onclick="openDetails('projet6')">Découvrir</button>
+                </div>
+            </article>
+
+            <!-- Réalisation 7 : Expansion E-Commerce -->
+            <article class="activity-card" data-category="collaborations">
+                <div class="activity-header">
+                    <div class="activity-badge">Projet commercial</div>
+                    <div class="activity-image" style="background: linear-gradient(135deg, #ff6b9d 0%, #ff8fb8 100%);">
+                        🛒
+                    </div>
+                </div>
+                <div class="activity-content">
+                    <h3>Plateforme E-Commerce Omnichannel</h3>
+                    <p class="activity-description">Lancement d'une boutique en ligne moderne avec intégration des réseaux sociaux, vente en ligne et services de livraison personnalisés.</p>
+                    <div class="activity-meta">
+                        <span class="meta-item">📅 Avril 2023</span>
+                        <span class="meta-item">💻 Digital</span>
+                        <span class="meta-item">📈 +150% ventes</span>
+                    </div>
+                    <ul class="activity-highlights">
+                        <li>Plateforme omnichannel</li>
+                        <li>Livraison 48h en France</li>
+                        <li>10,000+ clients online</li>
+                    </ul>
+                    <button class="btn btn-primary btn-small" onclick="openDetails('projet7')">Découvrir</button>
+                </div>
+            </article>
+
+            <!-- Réalisation 8 : Édition Limitée Artiste -->
+            <article class="activity-card" data-category="savons">
+                <div class="activity-header">
+                    <div class="activity-badge">Édition spéciale</div>
+                    <div class="activity-image" style="background: linear-gradient(135deg, #c850c0 0%, #e364d4 100%);">
+                        🎨
+                    </div>
+                </div>
+                <div class="activity-content">
+                    <h3>Éditions Limitées Artistes</h3>
+                    <p class="activity-description">Collaboration artistique : savons créés en partenariat avec des artistes locaux bisontins avec design et emballage uniques.</p>
+                    <div class="acnos créations ?</h2>
+                <p>Découvrez notre catalogue complet ou contactez-nous pour des collaborations</p>
+                <div class="cta-buttons>
+                    <a href="Catalogue.html" class="btn btn-primary">Voir le catalogue</a>
+                    <a href="Contact.html" class="btn btn-secondary">Nous contacter
+                    <ul class="activity-highlights">
+                        <li>Collaboration 6 artistes</li>
+                        <li>Design exclusif unique</li>
+                        <li>Éditions limitées 200 ex</li>
+                    </ul>
+                    </div>
+                    <ul class="activity-highlights">
+                        <li>Accompagnement adulte</li>
+                        <li>Savon à emporter</li>
+                        <li>Goûter inclus</li>
+                    </ul>
+                </div>
+            </article>
+        </section>
+    
+    <footer class="site-footer">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Le Savon Bisontin</h3>
+                    <p>Savons artisanaux fabriqués à Besançon avec passion et expertise depuis plus de 10 ans.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Horaires</h3>
+                    <p>Lundi - Vendredi: 10h - 18h<br>Samedi: 10h - 17h<br>Dimanche: Fermé</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Le Savon Bisontin. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./BubbleAnimation.js"></script>
+    <script src="./ActivitésScript.js"></script>
+</body>
+</html>

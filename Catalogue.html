@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Catalogue — Le Savon Bisontin</title>
+    <link rel="stylesheet" href="./AccueilStyle.css">
+    <link rel="stylesheet" href="./CatalogueStyle.css">
+    <meta name="description" content="Catalogue complet de savons artisanaux — Le Savon Bisontin">
+</head>
+<body>
+    <!-- En-tête et navigation -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="accueil.html" class="brand">
+                <img src="./Photos/Le Savon Bisontin Logo.jpg" alt="Logo Le Savon Bisontin" class="logo">
+                <span class="brand-text">
+                    <span class="company-name">Le Savon Bisontin</span>
+                    <span class="slogan">Savons artisanaux — Douceur & Tradition</span>
+                </span>
+            </a>
+            <nav>
+                <ul class="main-nav">
+                    <li><a href="accueil.html">Accueil</a></li>
+                    <li><a href="activités.html">Activités</a></li>
+                    <li><a href="Historique.html">Historique</a></li>
+                    <li><a href="Équipe.html">Notre Équipe</a></li>
+                    <li><a href="Catalogue.html" class="active">Catalogue</a></li>
+                    <li><a href="Contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Bannière Héro -->
+    <section class="hero" role="region" aria-label="Bannière Catalogue">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Notre Catalogue</h1>
+            <p class="hero-sub">Découvrez notre sélection complète de savons artisanaux</p>
+        </div>
+    </section>
+
+    <!-- Contenu principal -->
+    <main class="container-fluid">
+        <div class="catalog-wrapper">
+            <!-- Section Produits -->
+            <section class="products-section">
+                <div class="products-header">
+                    <h2>Nos Savons</h2>
+                    <div class="filter-controls">
+                        <select id="categoryFilter" class="category-filter">
+                            <option value="all">Toutes les catégories</option>
+                            <option value="classique">Gamme Classique</option>
+                            <option value="premium">Gamme Premium</option>
+                            <option value="therapeutique">Thérapeutique</option>
+                            <option value="limited">Éditions Limitées</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Grille de produits -->
+                <div class="products-grid" id="productsGrid">
+                    <!-- Les produits seront insérés par JavaScript -->
+                </div>
+            </section>
+
+            <!-- Panier lateral -->
+            <aside class="cart-sidebar">
+                <div class="cart-header">
+                    <h2>Votre Panier</h2>
+                    <button class="cart-close" id="cartClose">✕</button>
+                </div>
+
+                <!-- Contenu du panier -->
+                <div class="cart-items" id="cartItems">
+                    <div class="empty-cart">
+                        <div class="empty-icon">🛒</div>
+                        <p>Votre panier est vide</p>
+                    </div>
+                </div>
+
+                <!-- Résumé et paiement -->
+                <div class="cart-footer">
+                    <div class="cart-summary">
+                        <div class="summary-row">
+                            <span>Sous-total :</span>
+                            <span id="subtotal">0,00 €</span>
+                        </div>
+                        <div class="summary-row">
+                            <span>Frais de port :</span>
+                            <span id="shipping">Gratuit</span>
+                        </div>
+                        <div class="summary-row total">
+                            <span>Total :</span>
+                            <span id="total">0,00 €</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary btn-checkout" id="checkoutBtn">Procéder au paiement</button>
+                    <button class="btn btn-secondary btn-continue" id="continueBtn">Continuer vos achats</button>
+                </div>
+            </aside>
+
+            <!-- Bouton panier mobile -->
+            <button class="cart-toggle-mobile" id="cartToggleMobile">
+                🛒 <span class="cart-count" id="cartCountMobile">0</span>
+            </button>
+        </div>
+    </main>
+
+    <!-- Modal Produit -->
+    <div class="modal-backdrop" id="productModal" onclick="closeProductModal()">
+        <div class="modal-product" onclick="event.stopPropagation()">
+            <button class="modal-close" onclick="closeProductModal()">&times;</button>
+            <div id="modalContent"></div>
+        </div>
+    </div>
+
+    <!-- Modal Paiement -->
+    <div class="modal-backdrop" id="paymentModal" onclick="closePaymentModal()">
+        <div class="modal-payment" onclick="event.stopPropagation()">
+            <button class="modal-close" onclick="closePaymentModal()">&times;</button>
+            <div id="paymentContent">
+                <h2>Finaliser votre commande</h2>
+                <form id="paymentForm">
+                    <div class="form-section">
+                        <h3>Informations Personnelles</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">Prénom *</label>
+                                <input type="text" id="firstName" name="firstName" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Nom *</label>
+                                <input type="text" id="lastName" name="lastName" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Téléphone *</label>
+                            <input type="tel" id="phone" name="phone" required>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3>Adresse de Livraison</h3>
+                        <div class="form-group">
+                            <label for="address">Adresse *</label>
+                            <input type="text" id="address" name="address" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="city">Ville *</label>
+                                <input type="text" id="city" name="city" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="zipcode">Code postal *</label>
+                                <input type="text" id="zipcode" name="zipcode" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3>Livraison</h3>
+                        <div class="form-group">
+                            <label for="distance">Distance (km) *</label>
+                            <input type="number" id="distance" name="distance" placeholder="Entrez la distance en km" min="0" step="0.1" required>
+                            <small>Cela permettra de calculer les frais de port (5€ par 10km)</small>
+                        </div>
+                    </div>
+
+                    <div class="form-section">
+                        <h3>Informations de Paiement</h3>
+                        <div class="form-group">
+                            <label for="cardName">Nom sur la carte *</label>
+                            <input type="text" id="cardName" name="cardName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="cardNumber">Numéro de carte *</label>
+                            <input type="text" id="cardNumber" name="cardNumber" placeholder="1234 5678 9012 3456" maxlength="19" required>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="expiry">Expiration (MM/AA) *</label>
+                                <input type="text" id="expiry" name="expiry" placeholder="MM/AA" maxlength="5" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="cvv">CVV *</label>
+                                <input type="text" id="cvv" name="cvv" placeholder="123" maxlength="3" required>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-secondary" onclick="closePaymentModal()">Annuler</button>
+                        <button type="submit" class="btn btn-primary">Payer €</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Confirmation -->
+    <div class="modal-backdrop" id="confirmationModal" onclick="closeConfirmationModal()">
+        <div class="modal-confirmation" onclick="event.stopPropagation()">
+            <div class="confirmation-content">
+                <div class="success-icon">✓</div>
+                <h2>Merci !</h2>
+                <p>Votre commande a bien été prise en compte</p>
+                <div class="confirmation-details">
+                    <p>Plus d'informations par mail : <strong>LeSavonBisontin@gmail.com</strong></p>
+                </div>
+                <button class="btn btn-primary" onclick="confirmationReturn()">Retour à l'accueil</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pied de page -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Le Savon Bisontin</h3>
+                    <p>Savons artisanaux fabriqués à Besançon avec passion et expertise depuis 2010.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Horaires</h3>
+                    <p>Lundi - Vendredi: 10h - 18h<br>Samedi: 10h - 17h<br>Dimanche: Fermé</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Le Savon Bisontin. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./BubbleAnimation.js"></script>
+    <script src="./CatalogueScript.js"></script>
+</body>
+</html>

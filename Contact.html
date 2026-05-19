@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact — Le Savon Bisontin</title>
+    <link rel="stylesheet" href="./AccueilStyle.css">
+    <link rel="stylesheet" href="./ContactStyle.css">
+    <meta name="description" content="Contactez Le Savon Bisontin — Savons artisanaux fabriqués à Besançon">
+</head>
+<body>
+    <!-- En-tête et navigation -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="accueil.html" class="brand">
+                <img src="./Photos/Le Savon Bisontin Logo.jpg" alt="Logo Le Savon Bisontin" class="logo">
+                <span class="brand-text">
+                    <span class="company-name">Le Savon Bisontin</span>
+                    <span class="slogan">Savons artisanaux — Douceur & Tradition</span>
+                </span>
+            </a>
+            <nav>
+                <ul class="main-nav">
+                    <li><a href="accueil.html">Accueil</a></li>
+                    <li><a href="activités.html">Activités</a></li>
+                    <li><a href="Historique.html">Historique</a></li>
+                    <li><a href="Équipe.html">Notre Équipe</a></li>
+                    <li><a href="Catalogue.html">Catalogue</a></li>
+                    <li><a href="Contact.html" class="active">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Bannière Héro -->
+    <section class="hero" role="region" aria-label="Bannière Contact">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Nous Contacter</h1>
+            <p class="hero-sub">Une question ? Nous sommes à votre écoute</p>
+        </div>
+    </section>
+
+    <!-- Contenu principal -->
+    <main class="container main-content">
+        <section class="contact-section">
+            <div class="contact-wrapper">
+                <!-- Informations de contact -->
+                <div class="contact-info">
+                    <h2>Nos Coordonnées</h2>
+                    
+                    <div class="info-block">
+                        <div class="info-icon">📍</div>
+                        <div class="info-content">
+                            <h3>Adresse</h3>
+                            <p>
+                                Le Savon Bisontin<br>
+                                Rue de la Saline<br>
+                                25000 Besançon<br>
+                                France
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="info-block">
+                        <div class="info-icon">📞</div>
+                        <div class="info-content">
+                            <h3>Téléphone</h3>
+                            <p>
+                                <a href="tel:+33381123456">+33 (0)3 81 12 34 56</a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="info-block">
+                        <div class="info-icon">📧</div>
+                        <div class="info-content">
+                            <h3>Email</h3>
+                            <p>
+                                <a href="mailto:LeSavonBisontin@gmail.com">LeSavonBisontin@gmail.com</a>
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="info-block">
+                        <div class="info-icon">🕐</div>
+                        <div class="info-content">
+                            <h3>Horaires d'Ouverture</h3>
+                            <p>
+                                <strong>Lundi - Vendredi :</strong> 10h - 18h<br>
+                                <strong>Samedi :</strong> 10h - 17h<br>
+                                <strong>Dimanche :</strong> Fermé
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="info-block">
+                        <div class="info-icon">🌐</div>
+                        <div class="info-content">
+                            <h3>Réseaux Sociaux</h3>
+                            <div class="social-links">
+                                <a href="#facebook" class="social-link" title="Facebook">f</a>
+                                <a href="#instagram" class="social-link" title="Instagram">📷</a>
+                                <a href="#pinterest" class="social-link" title="Pinterest">P</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulaire de contact -->
+                <div class="contact-form-wrapper">
+                    <h2>Envoyez-nous un Message</h2>
+                    <form id="contactForm" class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Nom complet *</label>
+                            <input type="text" id="name" name="name" required placeholder="Votre nom">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required placeholder="votre.email@exemple.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Téléphone</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+33 (0)3 XX XX XX XX">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="subject">Sujet *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">-- Sélectionnez un sujet --</option>
+                                <option value="commande">Question sur une commande</option>
+                                <option value="produit">Demande d'information produit</option>
+                                <option value="partenariat">Proposition de partenariat</option>
+                                <option value="atelier">Inscription à un atelier</option>
+                                <option value="reclamation">Réclamation</option>
+                                <option value="autre">Autre</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="6" required placeholder="Votre message..."></textarea>
+                        </div>
+
+                        <div class="form-group checkbox">
+                            <input type="checkbox" id="consent" name="consent" required>
+                            <label for="consent">J'accepte que mes données soient utilisées pour vous répondre *</label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-submit">Envoyer mon message</button>
+                    </form>
+
+                    <!-- Message de succès -->
+                    <div id="successMessage" class="success-message" style="display: none;">
+                        <div class="success-icon">✓</div>
+                        <h3>Merci !</h3>
+                        <p>Votre message a bien été envoyé. Nous vous répondrons dans les meilleurs délais.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Map -->
+        <section class="map-section">
+            <h2>Notre Localisation</h2>
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2765.5633693638374!2d6.800000000000001!3d47.24814000000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47a7cd8e8e8e8e8d%3A0x0!2sBesancon!5e0!3m2!1sfr!2sfr!4v1234567890" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+
+        <!-- Section FAQ -->
+        <section class="faq-section">
+            <h2>Questions Fréquentes</h2>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Livrez-vous en dehors de la France ?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Actuellement, nous livrons en France métropolitaine et dans certains pays d'Europe. Pour les autres destinations, contactez-nous directement pour un devis.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Quels sont les délais de livraison ?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Les commandes sont généralement expédiées sous 2 à 3 jours ouvrables. Les délais de livraison varient de 3 à 7 jours selon la distance.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Puis-je annuler ou modifier ma commande ?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Les modifications sont possibles dans les 24h suivant la commande. Contactez-nous rapidement par email ou téléphone.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Vos produits sont-ils vraiment naturels ?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Oui ! Tous nos savons sont composés à 100% d'ingrédients naturels et biodégradables. Consultez notre page Historique pour plus de détails sur nos méthodes de fabrication.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Comment puis-je participer à vos ateliers ?</span>
+                        <span class="faq-icon">+</span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Nos ateliers se déroulent sur rendez-vous. Contactez-nous via le formulaire ou appelez-nous pour connaître les dates disponibles.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pied de page -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Le Savon Bisontin</h3>
+                    <p>Savons artisanaux fabriqués à Besançon avec passion et expertise depuis 2010.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Horaires</h3>
+                    <p>Lundi - Vendredi: 10h - 18h<br>Samedi: 10h - 17h<br>Dimanche: Fermé</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Le Savon Bisontin. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="./BubbleAnimation.js"></script>
+    <script src="./ContactScript.js"></script>
+</body>
+</html>
